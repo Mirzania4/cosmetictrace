@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "sdk_version": "3.4.0",
+  "path": "/mcp",
+  "auth": {
+    "type": "oauth",
+    "issuer": "https://upgvjpdgndgknrgxtuna.supabase.co/auth/v1",
+    "require_oauth_client_claim": true,
+    "accepted_audiences": [
+      "authenticated"
+    ]
+  },
+  "mcp": {
+    "server": {
+      "name": "pixel-perfect-replica",
+      "version": "0.1.0",
+      "title": "Pixel Perfect Replica"
+    },
+    "tools": [
+      {
+        "name": "list_products",
+        "title": "List accessible products",
+        "description": "List products this signed-in account is allowed to access in CosmeticTrace.",
+        "annotations": {
+          "readOnlyHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "$schema": "https://json-schema.org/draft/2020-12/schema",
+          "type": "object",
+          "properties": {},
+          "additionalProperties": false
+        },
+        "outputSchema": null
+      },
+      {
+        "name": "list_batches",
+        "title": "List accessible batches",
+        "description": "List production batches this signed-in account is allowed to access, including approval and recording status.",
+        "annotations": {
+          "readOnlyHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "$schema": "https://json-schema.org/draft/2020-12/schema",
+          "type": "object",
+          "properties": {},
+          "additionalProperties": false
+        },
+        "outputSchema": null
+      },
+      {
+        "name": "get_batch",
+        "title": "Get batch details",
+        "description": "Retrieve details for a batch ID returned by list_batches, subject to the signed-in account's access.",
+        "annotations": {
+          "readOnlyHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "batch_id": {
+              "type": "string",
+              "format": "uuid",
+              "description": "Batch ID returned by list_batches."
+            }
+          },
+          "required": [
+            "batch_id"
+          ],
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "outputSchema": null
+      }
+    ]
+  }
+}

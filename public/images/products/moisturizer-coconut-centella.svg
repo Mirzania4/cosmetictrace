@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="title desc">
+  <title id="title">Moisturizer Minyak Kelapa dan Centella</title>
+  <desc id="desc">Ilustrasi jar pelembap dengan kelapa dan daun centella.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f5f0e2"/>
+      <stop offset="1" stop-color="#dce8d7"/>
+    </linearGradient>
+    <linearGradient id="jar" x1="0" y1="0" x2="0.9" y2="1">
+      <stop stop-color="#fffefa"/>
+      <stop offset="1" stop-color="#e2eadf"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#background)"/>
+  <circle cx="164" cy="110" r="112" fill="#ffffff" opacity=".36"/>
+  <circle cx="681" cy="373" r="148" fill="#b8cdb2" opacity=".28"/>
+  <path d="M102 354c28-95 77-151 151-173-13 88-56 151-151 173Z" fill="#6e9271"/>
+  <path d="M123 349c45-71 83-112 130-157M111 373c-8-67-35-109-82-143 6 72 31 117 82 143Z" fill="#9db596"/>
+  <path d="M642 136c-54 9-91 46-105 103 58-7 96-42 105-103ZM672 167c53 17 81 57 81 111-53-16-83-54-81-111ZM661 125c-5-54 19-91 68-113 5 53-18 91-68 113Z" fill="#7e9d79"/>
+  <circle cx="226" cy="350" r="49" fill="#785c42"/>
+  <circle cx="226" cy="350" r="34" fill="#f7f2e7"/>
+  <circle cx="226" cy="350" r="23" fill="#e1d3b8"/>
+  <path d="M205 345c14 7 28 8 42 2M211 361c11-6 21-7 31-3" stroke="#c3b28e" stroke-width="3" fill="none"/>
+  <ellipse cx="405" cy="390" rx="143" ry="23" fill="#9daf99" opacity=".25"/>
+  <rect x="313" y="144" width="184" height="44" rx="15" fill="#5a765c"/>
+  <path d="M330 185h150l-11 164c-2 23-19 40-42 40h-44c-23 0-40-17-42-40l-11-164Z" fill="url(#jar)" stroke="#5d7b60" stroke-width="4"/>
+  <rect x="342" y="208" width="126" height="113" rx="20" fill="#f7f6ec"/>
+  <path d="M365 235c13-19 25-26 40-26s27 7 40 26" stroke="#8ca689" stroke-width="3" fill="none"/>
+  <text x="405" y="258" text-anchor="middle" fill="#355b40" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">REM PAH AYU</text>
+  <text x="405" y="285" text-anchor="middle" fill="#31533d" font-family="Arial,sans-serif" font-size="19" font-weight="700">MOISTURIZER</text>
+  <text x="405" y="306" text-anchor="middle" fill="#667d66" font-family="Arial,sans-serif" font-size="12">COCONUT + CENTELLA</text>
+  <path d="M540 333c17-44 47-66 89-66-12 43-40 67-89 66ZM546 340c-2-42-19-68-53-87 2 44 17 72 53 87Z" fill="#8ca98a"/>
+</svg>

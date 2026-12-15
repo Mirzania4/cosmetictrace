@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="title desc">
+  <title id="title">Facial Wash Bengkoang dan Lidah Buaya</title>
+  <desc id="desc">Ilustrasi tube pembersih wajah dengan bengkoang dan daun lidah buaya.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f8f4e9"/>
+      <stop offset="1" stop-color="#dce8d9"/>
+    </linearGradient>
+    <linearGradient id="tube" x1="0" y1="0" x2="0.9" y2="1">
+      <stop stop-color="#fffefa"/>
+      <stop offset="1" stop-color="#e9eee2"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#background)"/>
+  <circle cx="665" cy="104" r="118" fill="#ffffff" opacity=".35"/>
+  <circle cx="128" cy="392" r="150" fill="#b9ceb5" opacity=".3"/>
+  <path d="M75 310c76-23 119-76 147-157-72 19-130 67-147 157Z" fill="#789878"/>
+  <path d="M99 315c38-67 73-111 121-152M83 338c-3-69-27-112-67-150 1 74 20 122 67 150Z" fill="#a2b998"/>
+  <path d="M682 332c-68-42-102-102-106-191 66 40 112 102 106 191Z" fill="#66896d"/>
+  <path d="M681 347c-15-71-41-128-94-189M715 357c4-63 31-105 74-139-1 67-24 112-74 139Z" fill="#94ac8d"/>
+  <ellipse cx="153" cy="359" rx="43" ry="27" transform="rotate(-32 153 359)" fill="#f3ead4"/>
+  <path d="M123 367c20-25 43-38 69-45" stroke="#dacba8" stroke-width="4" fill="none"/>
+  <ellipse cx="626" cy="365" rx="41" ry="25" transform="rotate(28 626 365)" fill="#f3ead4"/>
+  <path d="M598 349c25 15 43 31 58 51" stroke="#dacba8" stroke-width="4" fill="none"/>
+  <ellipse cx="403" cy="394" rx="130" ry="22" fill="#a1b29b" opacity=".25"/>
+  <path d="M338 123c0-15 12-27 27-27h76c15 0 27 12 27 27l-14 228c-1 15-13 26-28 26h-46c-15 0-27-11-28-26l-14-228Z" fill="url(#tube)" stroke="#66816a" stroke-width="4"/>
+  <rect x="377" y="80" width="52" height="29" rx="8" fill="#84a184"/>
+  <rect x="371" y="367" width="64" height="30" rx="8" fill="#496d53"/>
+  <path d="M365 184h76" stroke="#d4dfce" stroke-width="3"/>
+  <text x="403" y="220" text-anchor="middle" fill="#385a42" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3">NUSASKIN</text>
+  <text x="403" y="258" text-anchor="middle" fill="#31533d" font-family="Arial,sans-serif" font-size="22" font-weight="700">FACIAL WASH</text>
+  <text x="403" y="285" text-anchor="middle" fill="#667d66" font-family="Arial,sans-serif" font-size="14">BENGKOANG + ALOE VERA</text>
+  <path d="M383 312c8-12 17-17 20-17s12 5 20 17c-8 10-15 15-20 15s-12-5-20-15Z" fill="#a6bd9d"/>
+  <path d="M403 298v27" stroke="#648269" stroke-width="2"/>
+</svg>
